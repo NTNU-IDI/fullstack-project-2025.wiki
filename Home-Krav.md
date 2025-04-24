@@ -1,1 +1,0 @@
-Krav for prosjektet
