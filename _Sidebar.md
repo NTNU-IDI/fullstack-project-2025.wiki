@@ -4,6 +4,6 @@
 
 ## [Krav](Krav)
 
-## [Brukertester og modeller](Brukertester og modeller)
+## [Brukertester/modeller](Brukertester/modeller)
 
 ## [Bærekraftsanalyse](Bærekraftsanalyse)
