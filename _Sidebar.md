@@ -5,6 +5,6 @@
 ## [Brukertester/modeller](Brukertester/modeller)
 
 ## [System](System)
-### - [Test]
+### - [Arkitektur](Arkitektur)
 
 ## [Bærekraftsanalyse](Bærekraftsanalyse)
