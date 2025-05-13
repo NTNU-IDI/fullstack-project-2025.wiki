@@ -2,7 +2,7 @@
 
 ## [Krav](Krav)
 
-## [Brukertester/modeller](Brukertester/modeller)
+## [Brukertester og modeller](Brukertester og modeller)
 
 ## [System](System)
 ### - [Arkitektur](Arkitektur)
