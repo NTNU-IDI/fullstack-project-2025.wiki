@@ -1,4 +1,1 @@
-## Hjem
-
-
 ## [Home](Home)
