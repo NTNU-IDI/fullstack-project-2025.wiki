@@ -14,5 +14,3 @@
 ### - [Installasjon](Installasjon)
 ### - [CI og testing](CI)
 ### - [Sikkerhet](Sikkerhet)
-
-## [Bærekraftsanalyse](Bærekraftsanalyse)
