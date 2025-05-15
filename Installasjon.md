@@ -27,16 +27,21 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
      `docker compose down`  
 
 
-2. Bygg prosjektet med maven. '-DskipTests' flagget hopper over å kjøre testene. Dette er grunnet en container feil som oppstår når flere testklasser kjøres. Hvis man likevel vil kjøre testene se steg 4.
+3. Bygg prosjektet med maven. '-DskipTests' flagget hopper over å kjøre testene. Dette er grunnet en container feil som oppstår når flere testklasser kjøres. Hvis man likevel vil kjøre testene se steg 5.
 
      `mvn clean install -DskipTests`
 
 
-3. Kjør backend-applikajsonen med følgende kommando. 
+4. Kjør backend-applikajsonen med følgende kommando. 
 
      `mvn spring-boot:run`
 
-4. Kjør backend-tester
+5. Kjør backend-tester
+Man kan kjøre de enkeltstående testklassene ved å bruke maven '-Dtest' flagget slik:
+- `mvn test -Dtest=NavnPåTestKlasse
+
+Eksempel med en av prosjektets testklasser:
+- `mvn test -Dtest=EventServiceTest`
 
 
 ### Starte Frontend-applikasjonen
