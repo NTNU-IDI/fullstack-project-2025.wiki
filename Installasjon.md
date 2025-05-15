@@ -6,8 +6,8 @@ kopier lenke og klon prosjektet i ønsket mappe på følgenede måte
 
 ***
 ### Starte Backend-applikasjonen
-Naviger til backend mappen fra prosjektroten
-***
+Naviger til backend mappen fra prosjektroten. 
+
 `cd backend`
 ***
 bygg prosjektet med maven
