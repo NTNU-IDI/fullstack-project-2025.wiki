@@ -39,7 +39,7 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
 5. Kjør backend-tester
 
 Grunnet den tidligere nevnte container feilen må man kjøre testklassene hver for seg. Man kan kjøre de enkeltstående testklassene ved å bruke maven '-Dtest' flagget slik:
-- `mvn test -Dtest=NavnPåTestKlasse
+- `mvn test -Dtest=NavnPåTestKlasse`
 
 Eksempel med en av prosjektets testklasser:
 - `mvn test -Dtest=EventServiceTest`
