@@ -12,7 +12,7 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
 
 2. Opprett database gjennom docker
    * Docker Desktop<br>
-     bruker må ha Docker Desktop innstallert og programmet må kjøres
+     bruker må ha Docker Desktop installert og programmet må kjøres
 
    * Make  
      setter opp database og river gammel instanse av databasen
