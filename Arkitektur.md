@@ -4,8 +4,7 @@ Strukturen til dette prosjektet følger en lagdelt struktur, hvor hvert lag har 
 
 ### Kilde filer
 Lokalisert under 'src/main/kotlin'
-Prosjektets kjerne logikk er organisert i pakker slik:
-
+Prosjektets kjerne logikk er organisert i pakker slik:<br>
 **controller**
 
 **service**
