@@ -6,16 +6,16 @@ kopier lenke og klon prosjektet i ønsket mappe på følgenede måte
 
 ***
 ### Starte Backend-applikasjonen
-Naviger til backend mappen fra prosjektroten. 
+1. Naviger til backend mappen fra prosjektroten. 
 
 `cd backend`  
 
-bygg prosjektet med maven. 
+2. Bygg prosjektet med maven. 
 
 `mvn clean install`
 
 
-Deretter kjør backend-applikajsonen med følgende kommando. 
+3. Kjør backend-applikajsonen med følgende kommando. 
 
 ` mvn spring-boot:run`
 
