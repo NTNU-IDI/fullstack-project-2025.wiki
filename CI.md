@@ -1,5 +1,4 @@
 
-## CI
 CI-pipelinen inkluderer automatiserte tester som kjører ved hver pull request.
 
 **Frontend:**
