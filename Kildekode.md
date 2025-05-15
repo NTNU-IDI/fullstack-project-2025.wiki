@@ -14,7 +14,11 @@ Frontend er utviklet i Vue og Tailwind CSS. Det er foreløpig lite kommentarer o
 Prosjektet har et REST API, i form av Spring Boot, der det brukes Swagger for å dokumentere endepunktene. Det er for øyeblikket ikke lagt inn noen metode for å hente ut denne dokumentasjonen automatisk, men dette kan enkelt fikses ved å:
 Oppdatere denne dependency-en i pom.xml:
 
-<pre> &lt;dependency&gt; &lt;groupId&gt;org.springdoc&lt;/groupId&gt; &lt;artifactId&gt;springdoc-openapi-starter-webmvc-ui&lt;/artifactId&gt; &lt;version&gt;2.8.6&lt;/version&gt; &lt;/dependency&gt; </pre>
+`<dependency>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+            <version>2.8.6</version> <!-- Check latest version -->
+        </dependency>`
 
 
 til <version>2.8.6</version>, og under authorizeHttpRequest i SecurityConfig.kt legge til:
@@ -25,3 +29,6 @@ til <version>2.8.6</version>, og under authorizeHttpRequest i SecurityConfig.kt 
                     "/swagger-ui.html"
                 ).permitAll()`
 
+https://cdn.discordapp.com/attachments/1364178688937164824/1372526871341830226/Screenshot_From_2025-05-15_12-49-46.png?ex=682718c2&is=6825c742&hm=62dd2cc37f5411cb379ed248940acc88cac43cb727342f52ab102cb0f5880394&
+
+https://cdn.discordapp.com/attachments/1364178688937164824/1372526871878697001/Screenshot_From_2025-05-15_12-50-26.png?ex=682718c2&is=6825c742&hm=c498c089dcb58141023606f2564fb7d33e50554839412c7b0170d4adae25cafa&
