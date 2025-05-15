@@ -17,13 +17,12 @@ Du kan deretter velge **én av følgende metoder**:
 
 ---
 
-### Alternativ 1: Bruke Make
+**Alternativ 1: Bruke Make**
 
 - Oppretter databasen på nytt og fjerner eventuell gammel instans:
-
 `make fresh`
 
-### Alternativ 2: Bruke Docker Compose manuelt
+**Alternativ 2: Bruke Docker Compose manuelt**
 
 - Starte databasen:
 `docker compose up -d mysql`
