@@ -23,9 +23,9 @@ Oppdatere denne dependency-en i pom.xml:
 
 til <version>2.8.6</version>, og under authorizeHttpRequest i SecurityConfig.kt legge til:
 
-authorize.requestMatchers(
+`authorize.requestMatchers(
                     "/swagger-ui/",
                     "/v3/api-docs/**",
                     "/swagger-ui.html"
-                ).permitAll()
+                ).permitAll()`
 
