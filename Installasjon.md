@@ -1,4 +1,4 @@
-## Getting started
+
 kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
 ***
 
