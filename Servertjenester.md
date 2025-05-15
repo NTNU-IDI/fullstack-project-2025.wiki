@@ -99,3 +99,7 @@
   *User login*
 - `GET /api/auth/email-verification/{verificationCode}`  
   *Verify user*
+
+## Notification Controller
+- *Endpoint:* `ws://localhost:8080.com/ws/topic/public/newsAlerts`
+- *Endpoint:* `ws://localhost:8080.com/ws/topic/public/events`
