@@ -37,3 +37,16 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
      `mvn spring-boot:run`
 
 
+### Starte Frontend-applikasjonen
+1. Naviger tilbake til hovedmappa 
+
+     `cd ..`  
+
+2. Last ned dependencies
+     
+     `pnpm i`  
+
+
+2. Kjør prosjektet på localhost
+
+     `pnpm dev`
