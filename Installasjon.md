@@ -22,10 +22,10 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
 
    _Alternativ 2: Bruke Docker Compose manuelt_
 
-   - Starte databasen:
+   - Starte databasen:<br>
    `docker compose up -d mysql`
 
-   - Stoppe og fjerne databasen:
+   - Stoppe og fjerne databasen:<br>
    `docker compose down`
 
 3. Bygg prosjektet med maven. ('-DskipTests' flagget hopper over å kjøre testene. Dette er grunnet en container feil som oppstår når flere testklasser kjøres. Hvis man likevel vil kjøre testene se steg 5.)
