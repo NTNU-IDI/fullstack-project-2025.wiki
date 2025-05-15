@@ -37,7 +37,8 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
      `mvn spring-boot:run`
 
 5. Kjør backend-tester
-Man kan kjøre de enkeltstående testklassene ved å bruke maven '-Dtest' flagget slik:
+
+Grunnet den tidligere nevnte container feilen må man kjøre testklassene hver for seg. Man kan kjøre de enkeltstående testklassene ved å bruke maven '-Dtest' flagget slik:
 - `mvn test -Dtest=NavnPåTestKlasse
 
 Eksempel med en av prosjektets testklasser:
