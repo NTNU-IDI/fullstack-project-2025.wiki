@@ -10,25 +10,26 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
 
      `cd backend`  
 
-2. Opprett database gjennom docker
-   * Docker Desktop<br>
-     bruker må ha Docker Desktop installert og programmet må kjøres
+2. Opprett database med DOcker (to alternativer)
 
-   * Make  
-     setter opp database og river gammel instanse av databasen
-  
-     `make fresh`  
+For å sette opp databasen må du ha **Docker Desktop installert og kjørende**.<br>
+Du kan deretter velge **én av følgende metoder**: 
 
-   * Docker compose (Bruk dette om du ikke har 'make' installert på din maskin) 
+---
 
-     setter opp database  
+### Alternativ 1: Bruke Make
 
-     `docker compose up -d mysql`  
+- Oppretter databasen på nytt og fjerner eventuell gammel instans:
 
-     river ned database  
-     
-     `docker compose down`  
+`make fresh`
 
+### Alternativ 2: Bruke Docker Compose manuelt
+
+- Starte databasen:
+`docker compose up -d mysql`
+
+-Stoppe og fjerne databasen
+`docker compose down
 
 3. Bygg prosjektet med maven. ('-DskipTests' flagget hopper over å kjøre testene. Dette er grunnet en container feil som oppstår når flere testklasser kjøres. Hvis man likevel vil kjøre testene se steg 5.)
 
