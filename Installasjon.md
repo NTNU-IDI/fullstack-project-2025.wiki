@@ -38,6 +38,7 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
 
 4. Kjør backend-tester
 
+
 ### Starte Frontend-applikasjonen
 1. Naviger tilbake til hovedmappa 
 
