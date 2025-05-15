@@ -11,7 +11,7 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
      `cd backend`  
 
 2. Opprett database gjennom docker
-   * Docker Desktop
+   * Docker Desktop<br>
      bruker må ha Docker Desktop innstallert og programmet må kjøres
 
    * Make  
