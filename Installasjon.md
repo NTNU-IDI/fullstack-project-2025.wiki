@@ -8,11 +8,11 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
 ### Starte Backend-applikasjonen
 1. Naviger til backend mappen fra prosjektroten. 
 
-`cd backend`  
+    `cd backend`  
 
 2. Bygg prosjektet med maven. 
 
-`mvn clean install`
+    `mvn clean install`
 
 
 3. Kjør backend-applikajsonen med følgende kommando. 
