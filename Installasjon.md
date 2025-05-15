@@ -15,12 +15,12 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
    For å sette opp databasen må du ha **Docker Desktop installert og kjørende**.<br>
    Du kan deretter velge **én av følgende metoder**: 
 
-   _Alternativ 1: Bruke Make_
+   _Alternativ 1:_ Bruke Make
 
    - Oppretter databasen på nytt og fjerner eventuell gammel instans:
    `make fresh`
 
-   _Alternativ 2: Bruke Docker Compose manuelt_
+   _Alternativ 2:_ Bruke Docker Compose manuelt
 
    - Starte databasen:<br>
    `docker compose up -d mysql`
