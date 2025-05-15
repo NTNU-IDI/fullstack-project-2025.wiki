@@ -1,8 +1,6 @@
 # API Endepunkter
 
 ## Storage Controller
-
-- **Storage management APIs**
   - `PUT /api/storages/update`  
     *Update storage name and location*
   - `POST /api/storages/remove-member`  
@@ -20,7 +18,6 @@
 
 
 ## Item Controller
-- **Item management APIs**
   - `POST /api/items/item-instances/{itemInstanceId}/edit`  
     *Edit an already existing item instance*
   - `POST /api/items/create-item-instance`  
