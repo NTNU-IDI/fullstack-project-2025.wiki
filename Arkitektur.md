@@ -1,77 +1,47 @@
 # Arkitektur
 
-Strukturen i dette prosjektet følger en lagdelt arkitektur hvor hvert lag har et tydelig ansvarsområde. Pakke-strukturen er organisert under navneområdet  
-`edu.ntnu.idatt2106.gr6.backend`, som følger vanlig konvensjon for Kotlin-baserte Spring Boot-prosjekter.
+Applikasjonen benytter en **lagdelt arkitektur (n-layered architecture)** som deler systemet inn i logiske lag med klare ansvarsområder.  
+Dette gir en strukturert, vedlikeholdbar og skalerbar løsning der hvert lag håndterer sitt domene.
+
+## Oversikt over arkitektur
+
+Systemet er bygget opp med følgende hovedlag:
+
+### 1. API-lag (Controller)
+Dette laget håndterer alle innkommende HTTP-forespørsler via REST API-er.  
+Controller-klasser tar imot forespørselen, validerer input, og videresender den til service-laget.
+
+- **Ansvar**: API-endepunkter og inputvalidering.
+- **Pakke**: `controller`
+
+### 2. Service-lag
+Her ligger forretningslogikken.  
+Service-laget behandler forespørsler fra controller-laget, utfører validering og koordinasjon, og kaller repository-laget for datatilgang.
+
+- **Ansvar**: Forretningsregler, datavalidering, transaksjonskontroll.
+- **Pakke**: `service`
+
+### 3. Repository-lag
+Repository-laget (Data Access Layer) har ansvar for å kommunisere med databasen gjennom JPA-repositories.
+
+- **Ansvar**: Datatilgang og persistering.
+- **Pakke**: `repository`
+
+### 4. Modell-lag (Entity)
+Modell-laget består av domenemodeller og JPA-entiteter som representerer tabellene i databasen.
+
+- **Ansvar**: Datamodeller brukt i databasen.
+- **Pakke**: `model`
+
+## Støttelag og hjelpeklasser
+
+I tillegg til hovedlagene benyttes følgende støttelag:
+
+| Lag                               | Beskrivelse                                                  |
+|------------------------------------|--------------------------------------------------------------|
+| **DTO (Data Transfer Objects)**    | Brukt for overføring av data mellom API og service.          |
+| **Exception-håndtering**           | Sentralisert håndtering av applikasjonsfeil.                 |
+| **Config**                         | Konfigurasjon av sikkerhet, databaser, API-dokumentasjon osv. |
+| **Util / Helpers**                 | Diverse hjelpeklasser og verktøyfunksjoner.                 |
 
 ---
-
-## 📂 Kildekode
-
-Ligger under:  
-`src/main/kotlin`
-
-Prosjektets hovedlogikk er delt opp i følgende pakker:
-
-- **`controller`**  
-  Inneholder REST-kontrollere som håndterer innkommende API-forespørsler.
-
-- **`service`**  
-  Inneholder forretningslogikken til applikasjonen.
-
-- **`repository`**  
-  Inneholder grensesnitt og klasser for databasetilgang.
-
-- **`model`**  
-  Inneholder datamodeller og entiteter brukt i applikasjonen.
-
-- **`DTOs`**  
-  Inneholder "Data Transfer Objects" som benyttes for dataoverføring mellom lag.
-
-- **`exception`**  
-  Inneholder klasser for håndtering av unntak (exceptions).
-
-- **`config`**  
-  Inneholder konfigurasjonsklasser for applikasjonen.
-
-- **`util`**  
-  Inneholder ulike hjelpeklasser.
-
----
-
-## 🚀 Applikasjonsstart
-
-- **`BackendApplication.kt`**  
-  Tjener som hovedinngangspunkt (entry point) for Spring Boot-applikasjonen.
-
----
-
-## ⚙️ Ressurser
-
-Ligger under:  
-`src/main/resources`
-
-- Inneholder konfigurasjonsfiler som **`application.properties`**.
-- Database-migrasjonsskript ligger i egen mappe **`migrations`**.
-
----
-
-## 🧪 Testklasser
-
-Ligger under:  
-`src/test/kotlin`
-
-- Følger samme pakkestruktur som kildekoden for å sikre konsistens i testing.
-
----
-
-## 📦 Byggeartefakter
-
-- Output fra bygging og testing av prosjektet lagres i **`target`**-mappen.
-
----
-
-## 🛠 Bygg og utrulling
-
-- **Maven (`pom.xml`)** brukes til avhengighetsstyring og byggautomatisering.
-- **Docker** er konfigurert med **`Dockerfile`** og **`docker-compose.yml`** for containerisering av applikasjonen og dens avhengigheter.
-- **Makefile** er inkludert for å forenkle vanlige bygge- og utrullingstasks.
