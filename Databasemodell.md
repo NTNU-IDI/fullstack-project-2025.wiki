@@ -7,6 +7,7 @@
 - **Entitet-relasjon (ER) modell:** Databasemodellen er basert på en ER-modell hvor hovedentiteter og relasjoner mellom disse er tydelig definert.
 - **Dataintegritet:** Bruk av fremmednøkler, constraints og datatyper for å sikre integritet og validitet.
 - **Flyway migrering:** Endringer i databasemodellen håndteres gjennom versjonerte migrasjonsskript (Flyway).
+- **Hovedidentiteter:** Databasens hovedidentiteter og relasjoenr kan sees i ER-diagrammet under.
 
 
 ## Migrasjonskontroll og versjonskontroll
