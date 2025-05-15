@@ -1,5 +1,3 @@
-# Arkitektur
-
 Applikasjonen benytter en **lagdelt arkitektur (n-layered architecture)** som deler systemet inn i logiske lag med klare ansvarsområder.  
 Dette gir en strukturert, vedlikeholdbar og skalerbar løsning der hvert lag håndterer sitt domene.
 
