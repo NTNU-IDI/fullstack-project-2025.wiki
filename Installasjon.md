@@ -15,8 +15,6 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
 For å sette opp databasen må du ha **Docker Desktop installert og kjørende**.<br>
 Du kan deretter velge **én av følgende metoder**: 
 
----
-
 **Alternativ 1: Bruke Make**
 
 - Oppretter databasen på nytt og fjerner eventuell gammel instans:
