@@ -7,7 +7,7 @@
 ## [System](System)
 ### - [Arkitektur](Arkitektur)
 ### - [Prosjektstruktur](Prosjektstruktur)
-### - [Klassediagram](Klassediagram)
+### - [Klassediagrammer](Klassediagrammer)
 ### - [Servertjenester](Servertjenester)
 ### - [Databasemodell](Databasemodell)
 ### - [Kildekode](Kildekode)
