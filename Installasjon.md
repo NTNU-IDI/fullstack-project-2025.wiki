@@ -9,6 +9,7 @@ kopier lenke og klon prosjektet i ønsket mappe på følgenede måte
 Naviger til backend mappen fra prosjektroten. 
 
 `cd backend`  
+
 bygg prosjektet med maven. 
 
 `mvn clean install`
