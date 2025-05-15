@@ -1,5 +1,3 @@
-# Arkitektur
-
 Strukturen i dette prosjektet følger en lagdelt arkitektur hvor hvert lag har et tydelig ansvarsområde. Pakke-strukturen er organisert under navneområdet  
 `edu.ntnu.idatt2106.gr6.backend`, som følger vanlig konvensjon for Kotlin-baserte Spring Boot-prosjekter.
 
