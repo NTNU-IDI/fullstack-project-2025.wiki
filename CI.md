@@ -26,3 +26,9 @@ Det som ble dekt:
 - Bruker kan kun logge inn med gyldig data
 - Admin kan logge inn
 - Vanlig bruker får seg ikke inn på admin sidene
+
+### Backend
+
+IntegrationTest
+-AuthFlowTest/integrasjonstest: bruker flyten ved innlogging/registering. Den tester også beskyttede endepunkter med og uten bruker. Den tester kontroller, service og repository som trengs for å teste flyten.
+-EventServiceTest/enhetstest og integrasjonstest: tester logikken i eventService klassen. I tillegg
