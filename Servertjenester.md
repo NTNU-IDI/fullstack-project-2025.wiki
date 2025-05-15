@@ -65,7 +65,7 @@
 - `GET /api/markers/getAll`  
   *Get all markers*
 - `GET /api/markers/get/{id}`  
-  *Gets all markers*
+  *Get marker by id*
 - `DELETE /api/markers/delete/{id}`  
   *Deletes markers*
 
