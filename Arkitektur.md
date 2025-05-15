@@ -22,13 +22,13 @@ Service-laget behandler forespørsler fra controller-laget, utfører validering 
 - **Pakke**: `service`
 
 ### 3. Repository-lag
-Repository-laget (Data Access Layer) har ansvar for å kommunisere med databasen gjennom JPA-repositories.
+Repository-laget (Data Access Layer) har ansvar for å kommunisere med databasen gjennom.
 
 - **Ansvar**: Datatilgang og persistering.
 - **Pakke**: `repository`
 
 ### 4. Modell-lag (Entity)
-Modell-laget består av domenemodeller og JPA-entiteter som representerer tabellene i databasen.
+Modell-laget består av domenemodeller som representerer tabellene i databasen.
 
 - **Ansvar**: Datamodeller brukt i databasen.
 - **Pakke**: `model`
