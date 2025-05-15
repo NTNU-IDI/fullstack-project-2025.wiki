@@ -30,3 +30,5 @@ til <version>2.8.6</version>, og under authorizeHttpRequest i SecurityConfig.kt 
                 ).permitAll()`
 
 ![Bilde](https://cdn.discordapp.com/attachments/1364178688937164824/1372526871341830226/Screenshot_From_2025-05-15_12-49-46.png?ex=682718c2&is=6825c742&hm=62dd2cc37f5411cb379ed248940acc88cac43cb727342f52ab102cb0f5880394&)
+
+![https://cdn.discordapp.com/attachments/1364178688937164824/1372526871878697001/Screenshot_From_2025-05-15_12-50-26.png?ex=682718c2&is=6825c742&hm=c498c089dcb58141023606f2564fb7d33e50554839412c7b0170d4adae25cafa&](Bilde2)
