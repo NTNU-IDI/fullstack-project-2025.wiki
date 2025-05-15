@@ -41,7 +41,7 @@
   *Delete location history*
 - `POST /api/user/privacy-policy/change-location-tracking`  
   *Set location tracking preference*
-- `GET /api/user/send-email`
+
 
 ## Scenario Controller
 - `POST /api/scenarios/update`  
@@ -63,6 +63,7 @@
 - `POST /api/markers/closest`  
   *Finds the closest marker by type and location*
 - `GET /api/markers/getAll`  
+  *Get all markers*
 - `GET /api/markers/get/{id}`  
   *Gets all markers*
 - `DELETE /api/markers/delete/{id}`  
