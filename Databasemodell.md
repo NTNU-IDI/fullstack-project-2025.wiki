@@ -15,4 +15,5 @@
 - Alle endringer og 'fixtures' i databasen defineres som SQL-skript/schemas under `src/main/resources/db/migration`.
 
 ## ER-diagram
+ER-diagrammet viser kun tabller som er brukt i prosjektet. Ikke-ferdige/ubrukte tabeller vises ikke.
 ![ER-diagram](https://github.com/user-attachments/assets/bb7b48d2-29d8-4d7c-aa54-4f1e1d0d1d5b)
