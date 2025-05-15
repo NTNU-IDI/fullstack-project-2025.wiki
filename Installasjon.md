@@ -10,6 +10,10 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
 
      `cd backend`  
 
+```sh
+cd backend
+```
+
 2. Opprett database gjennom docker
    * Make  
      setter opp database og river gammel instanse av databasen
