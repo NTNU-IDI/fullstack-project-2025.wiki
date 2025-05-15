@@ -102,4 +102,6 @@
 
 ## Notification Controller
 - `Endpoint: ws://localhost:8080/ws/topic/public/newsAlerts`
+- receives notification alerts in real time
 - `Endpoint: ws://localhost:8080/ws/topic/public/events`
+- receives event news in real time
