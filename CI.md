@@ -10,7 +10,7 @@ CI-pipelinen inkluderer automatiserte tester som kjører ved hver pull request.
 - Rapportopplasting: Laster opp den rensede testrapporten som et artefakt for enklere gjennomgang.
 
 **Backend**
-- Sets up env. variables from GitHub
+- Setter env. variabler fra GitHub
 - Installerer siste versjonen av JDK 21
 - Bygger prosjektet med maven
 - Kjører tester med maven
