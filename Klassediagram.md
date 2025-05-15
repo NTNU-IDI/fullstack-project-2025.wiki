@@ -1,1 +1,2 @@
-Klassediagram
+# Klassediagrammer
+## Config
