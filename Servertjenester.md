@@ -1,7 +1,23 @@
 # API Endepunkter
 
 ## Storage Controller
+
 - **Storage management APIs**
+  - `PUT /api/storages/update`  
+    *Update storage name and location*
+  - `POST /api/storages/remove-member`  
+    *Remove user from storage*
+  - `POST /api/storages/join`  
+    *Join a storage*
+  - `POST /api/storages/create`  
+    *Create new storage*
+  - `GET /api/storages/{id}/members`  
+    *Get member names of a storage*
+  - `GET /api/storages/my-storages`  
+    *Get all storages a user is connected to*
+  - `DELETE /api/storages/{id}`  
+    *Delete a storage by ID*
+
 
 ## Item Controller
 - **Item management APIs**
