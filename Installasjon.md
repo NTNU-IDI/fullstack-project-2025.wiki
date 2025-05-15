@@ -19,7 +19,7 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
   
      `make fresh`  
 
-   * Docker compose  
+   * Docker compose (Bruk dette om du ikke har 'make' installert på din maskin) 
 
      setter opp database  
 
