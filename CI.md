@@ -23,7 +23,7 @@ Prosjektets teststrategi var tredelt: enhets- og integrasjonstesting av backend,
 
 I frontend ble det utviklet komponenttester med en total statement coverage (stmts) på 79,8%. Likevel ble ikke alle planlagte komponenttester ferdigstilt. Samtidig gir ikke tallene et helt nøyaktig bilde av faktisk testdekning. Flere filer og komponenter ble rapportert med 100 % dekning, til tross for at de ikke var inkludert i noen tester. Dette skyldes nok en svakhet i testoppsettet, hvor testverktøyet feilaktig inkluderte enkelte filer i coverage-rapporten uten at de faktisk ble kjørt i en test. 
 
-Komponenttester som faktisk ble gjennomført:
+Komponenttester som faktisk ble gjennomført:  
 App.test.js  
 EventCard.test.js  
 EventForm.test.js  
