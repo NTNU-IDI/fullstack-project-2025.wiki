@@ -8,3 +8,10 @@ CI-pipelinen inkluderer automatiserte tester som kjører ved hver pull request.
 - Enhetstester (Vitest): Kjører automatiserte enhetstester med Vitest.
 - Resultathåndtering: Renser testresultatene for fargekoder og genererer en ren test-rapport.
 - Rapportopplasting: Laster opp den rensede testrapporten som et artefakt for enklere gjennomgang.
+
+**Backend**
+- Sets up env. variables from GitHub
+- Installerer siste versjonen av JDK 21
+- Bygger prosjektet med maven
+- Kjører tester med maven
+- Lagrer dependencies i cache
