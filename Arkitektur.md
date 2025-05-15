@@ -1,23 +1,77 @@
 # Arkitektur
 
-Strukturen til dette prosjektet følger en lagdelt struktur, hvor hvert lag har et spesifikt ansvarsområde. Pakke strukturen er organisert under navneområdet 'edu.ntnu.idatt2106.gr6.backend', noe som følger den valige konvensjonen for Kotlin-baserte Spring-boot prosjekter.
+Strukturen i dette prosjektet følger en lagdelt arkitektur hvor hvert lag har et tydelig ansvarsområde. Pakke-strukturen er organisert under navneområdet  
+`edu.ntnu.idatt2106.gr6.backend`, som følger vanlig konvensjon for Kotlin-baserte Spring Boot-prosjekter.
 
-### Kilde filer
-Lokalisert under 'src/main/kotlin'
-Prosjektets kjerne logikk er organisert i pakker slik:
+---
 
-**controller:** Inneholder 'REST-controllers' som håndterer innkommende API forespørseler.
+## 📂 Kildekode
 
-**service:** Inneholer business logikken til prosjektet.
+Ligger under:  
+`src/main/kotlin`
 
-**repository:** Inneholder klassene med grensesnitt til databasen.
+Prosjektets hovedlogikk er delt opp i følgende pakker:
 
-**model:** Inneholder data modeller og entiteter brukt i prosjektet.
+- **`controller`**  
+  Inneholder REST-kontrollere som håndterer innkommende API-forespørsler.
 
-**DTOs:** Inneholder 'data tranfer objects' brukt til data overføring mellom lag.
+- **`service`**  
+  Inneholder forretningslogikken til applikasjonen.
 
-**exception:** Inneholder exceptionshåndteringsklassene
+- **`repository`**  
+  Inneholder grensesnitt og klasser for databasetilgang.
 
-**config:** Inneholder konfigurasjonsklassene.
+- **`model`**  
+  Inneholder datamodeller og entiteter brukt i applikasjonen.
 
-**util:** Inneholder ulike hjelpeklasser.
+- **`DTOs`**  
+  Inneholder "Data Transfer Objects" som benyttes for dataoverføring mellom lag.
+
+- **`exception`**  
+  Inneholder klasser for håndtering av unntak (exceptions).
+
+- **`config`**  
+  Inneholder konfigurasjonsklasser for applikasjonen.
+
+- **`util`**  
+  Inneholder ulike hjelpeklasser.
+
+---
+
+## 🚀 Applikasjonsstart
+
+- **`BackendApplication.kt`**  
+  Tjener som hovedinngangspunkt (entry point) for Spring Boot-applikasjonen.
+
+---
+
+## ⚙️ Ressurser
+
+Ligger under:  
+`src/main/resources`
+
+- Inneholder konfigurasjonsfiler som **`application.properties`**.
+- Database-migrasjonsskript ligger i egen mappe, for eksempel **`migrations`**.
+
+---
+
+## 🧪 Testklasser
+
+Ligger under:  
+`src/test/kotlin`
+
+- Følger samme pakkestruktur som kildekoden for å sikre konsistens i testing.
+
+---
+
+## 📦 Byggeartefakter
+
+- Output fra bygging og testing av prosjektet lagres i **`target`**-mappen.
+
+---
+
+## 🛠 Bygg og utrulling
+
+- **Maven (`pom.xml`)** brukes til avhengighetsstyring og byggautomatisering.
+- **Docker** er konfigurert med **`Dockerfile`** og **`docker-compose.yml`** for containerisering av applikasjonen og dens avhengigheter.
+- **Makefile** er inkludert for å forenkle vanlige bygge- og utrullingstasks.
