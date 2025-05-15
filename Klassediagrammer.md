@@ -1,6 +1,7 @@
+<!--
 # Klassediagrammer
 ![klassediagram](https://github.com/user-attachments/assets/ef33b8bf-2424-4b7b-9c24-e70e65c6f438)
-
+-->
 
 
 ## Config
