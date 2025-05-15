@@ -1,3 +1,5 @@
+
+## CI
 CI-pipelinen inkluderer automatiserte tester som kjører ved hver pull request.
 
 **Frontend:**
@@ -16,4 +18,11 @@ CI-pipelinen inkluderer automatiserte tester som kjører ved hver pull request.
 - Kjører tester med maven
 - Lagrer dependencies i cache
 
-***TESTING***
+## TESTING
+Prosjektets teststrategi var tredelt: enhets- og integrasjonstesting av backend, komponenttesting av frontend, samt ende-til-ende-testing med Cypress. I frontend ble det utviklet komponenttester med en total statement coverage (stmts) på 79,8%. Dette indikerer at majoriteten av applikasjonens logiske flyt i komponentene ble testet gjennom enhetstester, særlig for brukergrensesnittets kjernelogikk. Likevel ble ikke alle planlagte komponenttester ferdigstilt.
+
+Når det gjelder ende-til-ende-testing, ble Cypress brukt for å automatisere kritiske user stories, som for eksempel registrering, innlogging og å sjekke at vanlige brukere ikke får seg inn på admin/moderator sider. Det ble imidlertid ikke dekket alle planlagte Cypress-test scenarioer i løpet av utviklingen.
+Det som ble dekt:
+- Bruker kan kun logge inn med gyldig data
+- Admin kan logge inn
+- Vanlig bruker får seg ikke inn på admin sidene
