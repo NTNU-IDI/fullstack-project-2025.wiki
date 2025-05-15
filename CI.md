@@ -22,6 +22,8 @@ Prosjektets teststrategi var tredelt: enhets- og integrasjonstesting av backend,
 
 I frontend ble det utviklet komponenttester med en total statement coverage (stmts) på 79,8%. Likevel ble ikke alle planlagte komponenttester ferdigstilt. Samtidig gir ikke tallene et helt nøyaktig bilde av faktisk testdekning. Flere filer og komponenter ble rapportert med 100 % dekning, til tross for at de ikke var inkludert i noen tester. Dette skyldes nok en svakhet i testoppsettet, hvor testverktøyet feilaktig inkluderte enkelte filer i coverage-rapporten uten at de faktisk ble kjørt i en test. 
 
+Backend har en test coverage på 59% (av metoder). Den totale test coverage backend er noe vanskelig å regne ut ettersom testcontainere ikke lar seg kjøre sammen, men bare individuelt. Testene er sjekket for å ikke teste overlappende og da ligger backend test coverage på 59%
+
 Komponenttester som faktisk ble gjennomført:  
 App.test.js  
 EventCard.test.js  
@@ -36,8 +38,11 @@ Det som ble dekt:
 - Admin kan logge inn
 - Vanlig bruker får seg ikke inn på admin sidene
 
-### Backend
 
-IntegrationTest
--AuthFlowTest/integrasjonstest: bruker flyten ved innlogging/registering. Den tester også beskyttede endepunkter med og uten bruker. Den tester kontroller, service og repository som trengs for å teste flyten.
--EventServiceTest/enhetstest og integrasjonstest: tester logikken i eventService klassen. I tillegg
+Integrasjonstester er implementert for å teste at lagene i backend-applikasjonen jobber sammen. Det inkluderer da hele flyten fra endepunkt til database og tilbake igjen. Vi fikk ikke laget så mange integrasjonstester som vi hadde ønsket.
+- Autentiseringsflyt: Bruker registerer seg og logger inn
+- Bruker tester beskyttede endepunkter med og uten registrert bruker.
+
+Service-klasser med avansert logikk ble testet for å sikre at funksjonalitet fungerer som ønsket. Slike tester er en blanding mellom enhetstester og integrasjonstester i og med at repository testes indirekte gjennom service enhetstestene. Her skulle vi gjerne hatt flere tester.
+- CRUD-operasjoner for hendelser
+- CRUD-operasjoner for lagre.
