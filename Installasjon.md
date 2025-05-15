@@ -17,7 +17,7 @@ kopier lenken og klon prosjektet i ønsket mappe på følgenede måte
 
    _Alternativ 1:_ Bruke Make
 
-   - Oppretter databasen på nytt og fjerner eventuell gammel instans:
+   - Oppretter databasen på nytt og fjerner eventuell gammel instans:<br>
    `make fresh`
 
    _Alternativ 2:_ Bruke Docker Compose manuelt
