@@ -51,7 +51,7 @@ Ligger under:
 `src/main/resources`
 
 - Inneholder konfigurasjonsfiler som **`application.properties`**.
-- Database-migrasjonsskript ligger i egen mappe, for eksempel **`migrations`**.
+- Database-migrasjonsskript ligger i egen mappe **`migrations`**.
 
 ---
 
