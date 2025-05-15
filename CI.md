@@ -16,4 +16,4 @@ CI-pipelinen inkluderer automatiserte tester som kjører ved hver pull request.
 - Kjører tester med maven
 - Lagrer dependencies i cache
 
-*TESTING*
+***TESTING***
